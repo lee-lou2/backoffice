@@ -1,0 +1,8 @@
+.env
+staticfiles
+.idea
+__pycache__
+db.sqlite3
+
+src/secrets/serviceAccountKey.json
+src/static/js/firebase-config.js
